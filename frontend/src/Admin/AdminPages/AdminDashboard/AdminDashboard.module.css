@@ -1,0 +1,77 @@
+.container {
+  padding: 30px;
+  max-width: 900px;
+  margin: auto;
+  background: #f9fafc;
+  min-height: 100vh;
+}
+
+.title {
+  font-size: 28px;
+  font-weight: bold;
+  margin-bottom: 20px;
+}
+
+.topBar {
+  display: flex;
+  justify-content: flex-end;
+  margin-bottom: 15px;
+}
+
+.addBtn {
+  background: #4caf50;
+  color: white;
+  padding: 8px 14px;
+  border-radius: 6px;
+  text-decoration: none;
+  font-size: 14px;
+  transition: 0.2s;
+}
+
+.addBtn:hover {
+  background: #3c9440;
+}
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  background: white;
+}
+
+.table th,
+.table td {
+  padding: 12px;
+  border-bottom: 1px solid #ddd;
+}
+
+.actions {
+  width: 160px;
+}
+
+.editBtn {
+  background: #1e88e5;
+  color: white;
+  padding: 6px 10px;
+  border-radius: 5px;
+  margin-right: 8px;
+  text-decoration: none;
+  font-size: 13px;
+}
+
+.editBtn:hover {
+  background: #166eb8;
+}
+
+.deleteBtn {
+  background: #e53935;
+  color: white;
+  padding: 6px 10px;
+  border-radius: 5px;
+  border: none;
+  cursor: pointer;
+  font-size: 13px;
+}
+
+.deleteBtn:hover {
+  background: #c62828;
+}

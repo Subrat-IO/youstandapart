@@ -1,0 +1,427 @@
+/* StudentTestimonial.module.css */
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+.container {
+  font-family: 'Poppins', sans-serif;
+  min-height: 100vh;
+  background: linear-gradient(to bottom, #f8fafc, #ffffff);
+  padding: 5rem 1rem;
+  overflow: hidden;
+}
+
+.header {
+  max-width: 80rem;
+  margin: 0 auto 4rem;
+  text-align: center;
+}
+
+.badge {
+  display: inline-block;
+  padding: 0.5rem 1.5rem;
+  background: #dbeafe;
+  color: #2563eb;
+  border-radius: 9999px;
+  font-size: 0.875rem;
+  font-weight: 600;
+  margin-bottom: 1.5rem;
+  letter-spacing: 0.05em;
+}
+
+.title {
+  font-size: 3.5rem;
+  font-weight: bold;
+  color: #0f172a;
+  margin-bottom: 1rem;
+  line-height: 1.2;
+}
+
+.titleGradient {
+  background: linear-gradient(to right, #9333ea, #2563eb);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.slidersContainer {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.sliderWrapper {
+  overflow: hidden;
+  width: 100%;
+}
+
+.sliderTrackRight {
+  display: flex;
+  gap: 2rem;
+  animation: scrollRight 40s linear infinite;
+  width: max-content;
+}
+
+.sliderTrackLeft {
+  display: flex;
+  gap: 2rem;
+  animation: scrollLeft 40s linear infinite;
+  width: max-content;
+}
+
+@keyframes scrollRight {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-33.33%);
+  }
+}
+
+@keyframes scrollLeft {
+  0% {
+    transform: translateX(-33.33%);
+  }
+  100% {
+    transform: translateX(0);
+  }
+}
+
+.card {
+  min-width: 320px;
+  width: 320px;
+  height: 200px;
+  border-radius: 16px;
+  padding: 1.5rem;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.12);
+  position: relative;
+  overflow: hidden;
+  flex-shrink: 0;
+  display: flex;
+  flex-direction: column;
+  text-align: center;
+}
+
+.cardHeader {
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  margin-bottom: 0.75rem;
+}
+
+.iconWrapper {
+  background: transparent;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.icon {
+  
+  width: 2.5rem;
+  height: 2.5rem;
+  justify-content: center;
+  object-fit: contain;
+}
+
+
+.platform {
+  font-weight: 600;
+  font-size: 0.9rem;
+  margin-bottom: 0.5rem;
+  line-height: 1.2;
+  display: none;
+}
+
+.text {
+  font-size: 0.75rem;
+  line-height: 1.4;
+  margin-bottom: 0.75rem;
+  flex-grow: 1;
+  overflow: hidden;
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+}
+
+.authorSection {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  margin-top: auto;
+}
+
+.avatar {
+  width: 2rem;
+  height: 2rem;
+  border-radius: 9999px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.avatarText {
+  font-size: 0.7rem;
+  font-weight: 500;
+}
+
+.authorName {
+  font-weight: 600;
+  font-size: 0.75rem;
+  line-height: 1.2;
+}
+
+.authorRole {
+  font-size: 0.65rem;
+  line-height: 1.2;
+}
+
+/* Purple-Blue Gradient Card */
+.gradientPurpleBlue {
+  background: linear-gradient(180deg, #8b5cf6 0%, #3b82f6 100%);
+}
+
+.gradientPurpleBlue .quoteIcon {
+  color: rgba(255, 255, 255, 0.4);
+}
+
+.gradientPurpleBlue .text {
+  color: rgba(255, 255, 255, 0.95);
+}
+
+.gradientPurpleBlue .authorName {
+  color: white;
+}
+
+.gradientPurpleBlue .authorRole {
+  color: rgba(255, 255, 255, 0.8);
+}
+
+.gradientPurpleBlue .avatar {
+  background: rgba(255, 255, 255, 0.3);
+}
+
+.gradientPurpleBlue .avatarText {
+  color: white;
+}
+
+/* White Card */
+.gradientBlueIndigo {
+  background: #ffffff;
+}
+
+.gradientBlueIndigo .quoteIcon {
+  color: rgba(139, 92, 246, 0.2);
+}
+
+.gradientBlueIndigo .text {
+  color: #4b5563;
+}
+
+.gradientBlueIndigo .authorName {
+  color: #0f172a;
+}
+
+.gradientBlueIndigo .authorRole {
+  color: #6b7280;
+}
+
+.gradientBlueIndigo .avatar {
+  background: rgba(139, 92, 246, 0.1);
+}
+
+.gradientBlueIndigo .avatarText {
+  color: #8b5cf6;
+}
+
+/* Purple-Blue Gradient Card */
+.gradientVioletIndigo {
+  background: linear-gradient(180deg, #8b5cf6 0%, #3b82f6 100%);
+}
+
+.gradientVioletIndigo .quoteIcon {
+  color: rgba(255, 255, 255, 0.4);
+}
+
+.gradientVioletIndigo .text {
+  color: rgba(255, 255, 255, 0.95);
+}
+
+.gradientVioletIndigo .authorName {
+  color: white;
+}
+
+.gradientVioletIndigo .authorRole {
+  color: rgba(255, 255, 255, 0.8);
+}
+
+.gradientVioletIndigo .avatar {
+  background: rgba(255, 255, 255, 0.3);
+}
+
+.gradientVioletIndigo .avatarText {
+  color: white;
+}
+
+/* Purple-Blue Gradient Card */
+.gradientBlueSky {
+  background: linear-gradient(180deg, #8b5cf6 0%, #3b82f6 100%);
+}
+
+.gradientBlueSky .quoteIcon {
+  color: rgba(255, 255, 255, 0.4);
+}
+
+.gradientBlueSky .text {
+  color: rgba(255, 255, 255, 0.95);
+}
+
+.gradientBlueSky .authorName {
+  color: white;
+}
+
+.gradientBlueSky .authorRole {
+  color: rgba(255, 255, 255, 0.8);
+}
+
+.gradientBlueSky .avatar {
+  background: rgba(255, 255, 255, 0.3);
+}
+
+.gradientBlueSky .avatarText {
+  color: white;
+}
+
+/* Purple-Blue Gradient Card */
+.gradientPurpleViolet {
+  background: linear-gradient(180deg, #8b5cf6 0%, #3b82f6 100%);
+}
+
+.gradientPurpleViolet .quoteIcon {
+  color: rgba(255, 255, 255, 0.4);
+}
+
+.gradientPurpleViolet .text {
+  color: rgba(255, 255, 255, 0.95);
+}
+
+.gradientPurpleViolet .authorName {
+  color: white;
+}
+
+.gradientPurpleViolet .authorRole {
+  color: rgba(255, 255, 255, 0.8);
+}
+
+.gradientPurpleViolet .avatar {
+  background: rgba(255, 255, 255, 0.3);
+}
+
+.gradientPurpleViolet .avatarText {
+  color: white;
+}
+
+/* White Card */
+.gradientIndigoBlue {
+  background: #ffffff;
+}
+
+.gradientIndigoBlue .quoteIcon {
+  color: rgba(139, 92, 246, 0.2);
+}
+
+.gradientIndigoBlue .text {
+  color: #4b5563;
+}
+
+.gradientIndigoBlue .authorName {
+  color: #0f172a;
+}
+
+.gradientIndigoBlue .authorRole {
+  color: #6b7280;
+}
+
+.gradientIndigoBlue .avatar {
+  background: rgba(139, 92, 246, 0.1);
+}
+
+.gradientIndigoBlue .avatarText {
+  color: #8b5cf6;
+}
+
+/* Purple-Blue Gradient Card */
+.gradientVioletPurple {
+  background: linear-gradient(180deg, #8b5cf6 0%, #3b82f6 100%);
+}
+
+.gradientVioletPurple .quoteIcon {
+  color: rgba(255, 255, 255, 0.4);
+}
+
+.gradientVioletPurple .text {
+  color: rgba(255, 255, 255, 0.95);
+}
+
+.gradientVioletPurple .authorName {
+  color: white;
+}
+
+.gradientVioletPurple .authorRole {
+  color: rgba(255, 255, 255, 0.8);
+}
+
+.gradientVioletPurple .avatar {
+  background: rgba(255, 255, 255, 0.3);
+}
+
+.gradientVioletPurple .avatarText {
+  color: white;
+}
+
+/* White Card */
+.gradientOrangePink {
+  background: #ffffff;
+}
+
+.gradientOrangePink .quoteIcon {
+  color: rgba(139, 92, 246, 0.2);
+}
+
+.gradientOrangePink .text {
+  color: #4b5563;
+}
+
+.gradientOrangePink .authorName {
+  color: #0f172a;
+}
+
+.gradientOrangePink .authorRole {
+  color: #6b7280;
+}
+
+.gradientOrangePink .avatar {
+  background: rgba(139, 92, 246, 0.1);
+}
+
+.gradientOrangePink .avatarText {
+  color: #8b5cf6;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .title {
+    font-size: 2.5rem;
+  }
+
+  .container {
+    padding: 3rem 0.5rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .title {
+    font-size: 2rem;
+  }
+}

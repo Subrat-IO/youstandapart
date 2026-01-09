@@ -1,0 +1,532 @@
+/* Import Poppins Font */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+/* Import Flaticon */
+@import url('https://cdn-uicons.flaticon.com/2.6.0/uicons-regular-rounded/css/uicons-regular-rounded.css');
+@import url('https://cdn-uicons.flaticon.com/2.6.0/uicons-brands/css/uicons-brands.css');
+
+* {
+  font-family: 'Poppins', sans-serif;
+}
+
+/* Top Bar Styles */
+.topBar {
+  background: #1e293b;
+  color: white;
+  padding: 12px 0;
+  font-size: 14px;
+  transition: transform 0.3s ease, opacity 0.3s ease;
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 1001;
+}
+
+.topBar.hidden {
+  transform: translateY(-100%);
+  opacity: 0;
+  pointer-events: none;
+}
+
+.topBarContent {
+  max-width: 1380px;
+  margin: 0 auto;
+  padding: 0 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+}
+
+.topBarLeft,
+.topBarCenter,
+.topBarRight {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.topBarItem {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.topBarItem i {
+  font-size: 16px;
+}
+
+.hotBadge {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  padding: 4px 12px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.promoText {
+  font-size: 14px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.socialIcon {
+  color: white;
+  text-decoration: none;
+  width: 32px;
+  height: 32px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.1);
+  transition: background 0.3s;
+  font-size: 16px;
+}
+
+.socialIcon:hover {
+  background: rgba(255, 255, 255, 0.2);
+}
+
+.langSelector,
+.currency {
+  cursor: pointer;
+  padding: 4px 8px;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+/* Main Navbar Styles */
+.navbar {
+  background: white;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  position: fixed;
+  top: 50px;
+  height: 80px;
+  left: 0;
+  right: 0;
+  z-index: 1000;
+  transition: top 0.3s ease, box-shadow 0.3s ease;
+}
+
+.navbar.scrolled {
+  top: 0;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.navContent {
+  max-width: 1380px;
+  margin: 0 auto;
+  padding: 20px 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 40px;
+}
+
+.logoContainer {
+  display: flex;
+  align-items: center;
+}
+
+.logo {
+    margin-right: -10px;
+  height: 45px;
+  width: auto;
+  object-fit: contain;
+}
+
+.categoryBtn {
+  margin-top: -1.2rem;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 20px;
+  background: #f8fafc;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 500;
+  font-size: 15px;
+  transition: all 0.3s;
+}
+
+.categoryBtn:hover {
+  background: #e2e8f0;
+  transform: translateY(-2px);
+}
+
+.categoryBtn i {
+  font-size: 18px;
+}
+
+/* Navigation Menu */
+.navMenu {
+  display: flex;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  gap: 15px;
+  padding-X:20px;
+  flex: 1;
+  justify-content: center;
+  align-items: center;
+}
+
+.navItem {
+  position: relative;
+}
+
+.navLink {
+  text-decoration: none;
+  color: #1e293b;
+  font-weight: 500;
+  font-size: 15px;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 10px 0;
+  transition: color 0.3s;
+}
+
+.navLink:hover {
+  color: #667eea;
+}
+
+.arrow {
+  font-size: 14px;
+  transition: transform 0.3s ease;
+  display: inline-flex;
+  align-items: center;
+}
+
+.arrow.arrowUp {
+  transform: rotate(180deg);
+}
+
+/* Dropdown Menu */
+.dropdown {
+  position: absolute;
+  top: 100%;
+  left: 50%;
+  transform: translateX(-50%);
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.15);
+  min-width: 220px;
+  padding: 12px 0;
+  margin-top: 15px;
+  animation: slideDown 0.3s ease;
+}
+
+@keyframes slideDown {
+  from {
+    opacity: 0;
+    transform: translateX(-50%) translateY(-10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(-50%) translateY(0);
+  }
+}
+
+.dropdownItem {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px 24px;
+  color: #1e293b;
+  text-decoration: none;
+  transition: all 0.2s;
+  font-size: 14px;
+}
+
+.dropdownItem i {
+  font-size: 16px;
+  color: #667eea;
+}
+
+.dropdownItem:hover {
+  background: #f8fafc;
+  color: #667eea;
+  padding-left: 28px;
+}
+
+/* Right Side Navigation */
+.navRight {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.iconBtn {
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 10px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  position: relative;
+  color: #1e293b;
+  font-weight: 500;
+  font-size: 15px;
+  transition: color 0.3s;
+  border-radius: 8px;
+}
+
+.iconBtn:hover {
+  color: #667eea;
+  background: #f8fafc;
+}
+
+.iconBtn i {
+  font-size: 20px;
+}
+
+.badge {
+  position: absolute;
+  top: 4px;
+  right: 4px;
+  background: #ef4444;
+  color: white;
+  font-size: 10px;
+  padding: 2px 5px;
+  border-radius: 10px;
+  font-weight: 600;
+  min-width: 18px;
+  text-align: center;
+}
+
+/* Enroll Button with Sliding Text */
+.enrollBtn {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  border: none;
+  padding: 15px 35px;
+  border-radius: 50px;
+  cursor: pointer;
+  margin-left: -10px;
+  font-weight: 600;
+  font-size: 15px;
+  position: relative;
+  overflow: hidden;
+  transition: all 0.3s;
+  box-shadow: 0 4px 15px rgba(102, 126, 234, 0.3);
+  white-space: nowrap; /* 🟣 prevents text wrapping */
+}
+
+
+.enrollBtn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(102, 126, 234, 0.4);
+}
+
+.enrollBtn:active {
+  transform: translateY(0);
+}
+
+.enrollText {
+  position: relative;
+  display: inline-block;
+  animation: slideText 3s ease-in-out infinite;
+}
+
+@keyframes slideText {
+  0%, 100% {
+    transform: translateX(0);
+  }
+  50% {
+    transform: translateX(8px);
+  }
+}
+
+/* Mobile Menu */
+.mobileToggle {
+  display: none;
+  background: none;
+  border: none;
+  font-size: 24px;
+  cursor: pointer;
+  color: #1e293b;
+  padding: 8px;
+}
+
+.mobileMenu {
+  display: none;
+  background: white;
+  border-top: 1px solid #e2e8f0;
+  padding: 20px;
+}
+
+.mobileMenuItem {
+  padding: 12px 0;
+  border-bottom: 1px solid #f1f5f9;
+}
+
+.mobileMenuLink {
+  color: #1e293b;
+  text-decoration: none;
+  font-weight: 500;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 15px;
+}
+
+/* Responsive Design */
+@media (max-width: 1200px) {
+  .navMenu {
+    gap: 25px;
+  }
+  
+  .navContent {
+    gap: 30px;
+  }
+}
+
+@media (max-width: 1024px) {
+  .topBarContent {
+    flex-wrap: wrap;
+  }
+  
+  .topBarLeft,
+  .topBarCenter,
+  .topBarRight {
+    gap: 10px;
+  }
+  
+  .navMenu {
+    display: none;
+  }
+  
+  .mobileToggle {
+    display: block;
+    margin-left: auto;
+  }
+  
+  .mobileMenu {
+    display: block;
+  }
+  
+  .categoryBtn {
+    display: none;
+  }
+  
+  .navContent {
+    justify-content: space-between;
+  }
+}
+
+@media (max-width: 768px) {
+  .topBarLeft,
+  .topBarRight {
+    display: none;
+  }
+  .navbar{
+    top: 34px;
+    height: 71px;
+  }
+  
+  .topBarCenter {
+    justify-content: center;
+    width: 100%;
+  }
+  
+  .navRight .iconBtn span:not(.badge):not(.enrollText) {
+    display: none;
+  }
+  
+  .enrollBtn {
+    padding: 10px 20px;
+    font-size: 14px;
+  }
+  
+  .logo {
+    height: 60px;
+  }
+}
+
+@media (max-width: 480px) {
+  .topBar {
+    font-size: 12px;
+    padding: 8px 0;
+  }
+  
+  .promoText {
+    font-size: 12px;
+  }
+  
+  .logo {
+    height: 30px;
+  }
+  
+  .navContent {
+    padding: 15px;
+    gap: 15px;
+  }
+  
+  .enrollBtn {
+    padding: 8px 16px;
+    font-size: 13px;
+  }
+  
+  .iconBtn {
+    padding: 6px;
+  }
+  
+  .iconBtn i {
+    font-size: 18px;
+  }
+}
+
+/* 🔥 Hide Admin text on mobile/tablet */
+@media (max-width: 1024px) {
+  .iconBtn {
+    display: flex;
+    align-items: center;
+  }
+
+  /* hide the "Admin" label only */
+  .iconBtn i + span,
+  .iconBtn span:not(.badge) {
+    display: none;
+  }
+}
+
+/* 🔥 Hide Enroll button on mobile/tablet */
+@media (max-width: 1024px) {
+  .enrollBtn {
+    display: none;
+  }
+}
+
+/* 🔥 Keep only logo, search & cart visible */
+@media (max-width: 1024px) {
+  .navRight {
+    gap: 10px;
+  }
+  /* Hide the Admin icon button on all screens */
+.iconBtn:nth-child(3) {
+  display: none !important;
+}
+}
+
+
+/* Push search + cart to the far right on tablet/mobile */
+@media (max-width: 1024px) {
+  .navRight {
+    margin-left: auto;     /* move them right */
+    order: 3;              /* ensure they come before hamburger */
+    display: flex;
+    gap: 10px;
+  }
+
+  .mobileToggle {
+    order: 4;              /* hamburger after icons */
+    margin-left: 0;
+  }
+}
